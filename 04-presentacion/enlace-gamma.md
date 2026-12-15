@@ -1,6 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
+- https://gamma.app/docs/ACOMPANAR-PARA-NO-PERDER-ESTUDIANTES-7bdk0hl5xvn2eya
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
